@@ -1,0 +1,31 @@
+1. Create User (POST /api/users)
+
+   POST http://localhost:5000/api/users
+Body (JSON):
+{
+  "name": "Ali",
+  "email": "ali@example.com",
+  "password": "secret123",
+  "otp": "123456"
+}
+  
+2. Get All Users (GET /api/users)
+   
+   URL:http://localhost:5000/api/users
+
+3. Get single User by ID (GET /api/users/:id)
+
+   URL: http://localhost:5000/api/users/<userId>
+
+4. Update User (PUT /api/users/:id)
+   
+   URL: http://localhost:5000/api/users/<userId>
+Body:
+{
+  "name": "Ali Updated",
+  "otp": "000000"
+}
+
+5. Delete User (DELETE /api/users/:id)
+  
+  URL: http://localhost:5000/api/users/<userId>
